@@ -1,0 +1,659 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    height: auto;
+    width: 100vw;
+}
+
+header {
+    height: 75vh;
+    width: 100%;
+    background: #003b95;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#tob-bar {
+    height: 13%;
+    width: 85%;
+    display: flex;
+}
+
+.Satays {
+    border: 2px solid white;
+    border-radius: 40px;
+    padding: 10px 10px;
+    color: white;
+}
+
+#tob-left {
+    width: 60%;
+}
+
+#tob-left img {
+    height: 100%;
+    width: 50%;
+}
+
+#tob-right {
+    width: 40%;
+    display: flex;
+    gap: 13px;
+    color: white;
+    align-items: center;
+}
+
+#tob-right img {
+    height: 80%;
+    border-radius: 50%;
+}
+
+#tob-right button {
+    color: #003b95;
+    background-color: white;
+    border: 2px solid #003b95;
+    border-radius: 7px;
+    padding: 13px;
+    gap: 13px;
+}
+
+nav {
+    width: 85%;
+    height: 10%;
+    margin: 10px;
+}
+
+nav ul {
+    height: 90%;
+    width: 50%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    list-style: none;
+    margin-top: 13px;
+}
+
+
+nav li :hover {
+    background-color: #dce0e6;
+
+}
+
+h2 {
+    height: 100%;
+    width: 50%;
+    display: flex;
+    justify-content: space-between;
+    align-self: center;
+    color: white;
+}
+
+.hero-content {
+    width: 80%;
+    height: 50%;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px;
+    font-size: xx-large;
+
+}
+
+.hero-content h1 {
+    width: 100%;
+}
+
+.hero-content p {
+    width: 100%;
+    margin: 10;
+    line-height: 1.6;
+}
+
+#input-container {
+    width: 85%;
+    height: 10%;
+    background-color: goldenrod;
+    border-radius: 7px;
+    display: flex;
+    padding: 5px;
+    gap: 11px;
+
+}
+
+.input-fields {
+    width: 30%;
+    height: 50px;
+    background-color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 7px;
+}
+
+#input-container button {
+    width: 10%;
+    background-color: #003b95;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    font-weight: bold;
+    font-size: large;
+
+
+}
+
+.input-label {
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    justify-content: center;
+    width: 70%;
+    height: 100%;
+}
+
+.input-label input {
+    border: none;
+    outline: none;
+}
+
+.input-label label {
+    font-size: smaller;
+}
+
+input::placeholder {
+    font-weight: bold;
+    color: black;
+
+}
+
+main {
+    height: auto;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+#offers {
+    height: 100%;
+    width: 85%;
+}
+
+#chek-container {
+    padding: 7px;
+    margin-top: 10px;
+}
+
+
+#chek-container label {
+    font-weight: 40px;
+    font-size: medium;
+    margin: 7px;
+}
+
+#off-pro {
+    margin-top: 27px;
+}
+
+#gataways {
+    border: 1px solid gray;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 7px;
+    border-radius: 5px;
+    margin-top: 27px;
+}
+
+#gataways-img-container img {
+    height: 100px;
+    border-radius: 5px;
+
+}
+
+#gataways-contentnt p {
+    /* 4 dire, colock-wise /*
+    /* margin: 11px;
+    /* margin: 11px 0 11px 0; /*
+    */
+    margin: 11px 0;
+}
+
+#gataways-contentnt button {
+    background-color: #0263f6;
+    border-radius: 5px;
+    color: white;
+    padding: 11px 6px;
+    border: none;
+    font-size: large;
+}
+
+
+#p-1 {
+    font-size: small;
+
+}
+
+#trip {
+    height: auto;
+    width: 85%;
+    display: flex;
+    flex-direction: column;
+    align-items: column;
+    justify-content: center;
+    gap: 11px;
+    margin-top: 30px;
+
+}
+
+
+.trip-contanier {
+    width: 100%;
+    height: 300px;
+}
+
+
+.trip-cars-cont {
+    display: flex;
+    justify-content: space-between;
+    gap: 11px;
+    height: 100%;
+    width: 100%;
+}
+
+.trip-row-contanier {
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    padding: 21px;
+    color: white;
+    width: 25%;
+    height: 85%;
+    border-radius: 13px;
+}
+
+.trip-cards-cont h3,
+.trip-cards-cont p {
+    margin: 0 0 5px 11px;
+}
+
+#trip-row-1 {
+    background-image: url(./assets/new-dehli.png);
+    background-position: center;
+    object-fit: fit;
+}
+
+#trip-row-2 {
+    background-image: url(./assets/chennai.png);
+}
+
+#trip-row-3 {
+    background-image: url(./assets/hedrbad.png);
+}
+
+#trip-row-4 {
+    background-image: url(./assets/dajmal.png);
+}
+
+#trip-row-5 {
+    background-image: url(./assets/Ooty.png);
+}
+
+#trip-row-6 {
+    background-image: url(./assets/lonavla.png);
+}
+
+#trip-row-7 {
+    background-image: url(./assets/Manali.png);
+}
+
+#trip-row-8 {
+    background-image: url(./assets/Mussoorie.png);
+}
+
+#trip-row-9 {
+    background-image: url(./assets/bangalor.png);
+}
+
+#trip-row-10 {
+    background-image: url(./assets/Gurgaon.png);
+}
+
+#trip-row-11 {
+    background-image: url(./assets/Pune.png);
+}
+
+#trip-row-12 {
+    background-image: url(./assets/Guwhati.png);
+}
+
+.bg-img {
+    background-position: center;
+    background-repeat: no-repeat;
+    background: cover;
+    object-fit: fit;
+}
+
+#trip-more {
+    background-color: rgb(11, 11, 244);
+    color: white;
+    padding: 12px 17px;
+    border: none;
+    border-radius: 5px;
+    gap: 13px;
+    align-items: center;
+    margin-top: 20px;
+    margin-right: 28px;
+}
+
+#browse-property {
+    height: auto;
+    width: 85%;
+    margin-top: 21px;
+}
+
+#browse-property h3 {
+    font-size: x-large;
+}
+
+#browse-property-conatiner {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    gap: 13px;
+    margin-top: 11px;
+
+}
+
+.browse-property-cards {
+    height: 100%;
+    width: 33%;
+}
+
+.browse-property-cards img {
+    height: 100%;
+    width: 100%;
+    border-radius: 12px;
+}
+
+#unique-properties {
+    height: auto;
+    width: 85%;
+    margin-top: 30px;
+}
+
+#unique-properties h3,
+#unique-properties p {
+    margin: 21px 0;
+}
+
+.unique-properties-row {
+    width: 100%;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 11px;
+}
+
+.uni-pro-cards {
+    height: 100%;
+    width: 25%;
+    box-shadow: 1px 5px 7px 1px rgb(232, 226, 226);
+    border-radius: 10px;
+}
+
+#prop-bg-one {
+    background-image: url(./assets/wonderfull.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    object-position: center;
+
+}
+
+#prop-bg-one2 {
+    background-image: url(./assets/image2.jpg);
+
+}
+
+#prop-bg-one3 {
+    background-image: url(./assets/verygood.png);
+}
+
+#prop-bg-one4 {
+    background-image: url(./assets/Kolvam.png);
+}
+
+
+#prop-bg-one5 {
+    background-image: url(./assets/Varanasi.png);
+}
+
+#prop-bg-one6 {
+    background-image: url(./assets/Nagpur.png);
+}
+
+#prop-bg-one7 {
+    background-image: url(./assets/bhola.png);
+}
+
+#prop-bg-one8 {
+    background-image: url(./assets/Exelecnt.png);
+}
+
+#prop-bg-one9 {
+    background-image: url(./assets/old\ down.png);
+}
+
+#prop-bg-one10 {
+    background-image: url(./assets/Belváros.png);
+}
+
+#prop-bg-one10 {
+    background-image: url(./assets/Belváros.png);
+}
+
+#prop-bg-one10 {
+    background-image: url(./assets/Belváros.png);
+}
+
+#prop-bg-one10 {
+    background-image: url(./assets/Belváros.png);
+}
+
+#prop-bg-one11 {
+    background-image: url(./assets/Madrid\ City.png);
+}
+
+#prop-bg-one12 {
+    background-image: url(./assets/Tajhollyday.png);
+}
+
+#prop-bg-one13 {
+    background-image: url(./assets/DoubleTree.png);
+}
+
+#prop-bg-one14 {
+    background-image: url(./assets/Miscora.png);
+}
+
+#prop-bg-one15 {
+    background-image: url(./assets/taj.png);
+}
+
+#prop-bg-one16 {
+    background-image: url(./assets/taj.png);
+}
+
+
+#prop-bg-one17 {
+    background-image: url(./assets/taj.png);
+}
+
+#prop-bg-one18 {
+    background-image: url(./assets/Taj\ Fort\ .png);
+}
+
+.uni-props-cards-img {
+    width: 95%;
+    height: 50%;
+    border-radius: 11px 11px 0 0;
+
+}
+
+.uni-props-cards-img i {
+    background-color: white;
+    padding: 5px;
+    margin: 7px 0 0 230px;
+    border-radius: 50%;
+
+
+}
+
+.uni-props-content {
+    width: 93%;
+    height: 40%;
+    padding: 7px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    border-radius: 0 0 11px 11px;
+}
+
+.cont-top {
+    height: auto;
+
+}
+
+.cont-top span {
+    font-size: small;
+}
+
+.top-tag {
+    background-color: #0263f6;
+    color: white
+}
+
+.uni-props-content h4 {
+    margin-bottom: -17px;
+}
+
+.pro-location {
+    font-size: small;
+}
+
+.pro-location {
+    display: flex;
+}
+
+.prop-rating p {
+    background-color: blue;
+    color: white;
+    padding: 1px;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 3px;
+    font-size: small;
+    padding: 3px;
+}
+
+.prop-review {
+    height: 60%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+.prop-review span {
+    background-color: transparent;
+    font-size: small;
+}
+
+.pro-bottom {
+    display: flex;
+    width: 100%;
+    height: 30px;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    font-size: small;
+}
+
+.prop-rating {
+    height: 30px;
+    gap: 5px;
+    margin-top: -19px;
+    display: flex;
+    align-items: center;
+
+}
+
+.pro-bottom span {
+    text-decoration: line-through;
+    color: red;
+}
+
+#travel {
+    height: 200px;
+    width: 85%;
+    margin-top: 31px;
+}
+
+#travel-container-img img {
+    width: 90px;
+    height: 90px;
+}
+
+#travel-container {
+    width: 98%;
+    height: 50%;
+    margin-top: 19px;
+    border: 1px solid rgb(202, 189, 189);
+    display: flex;
+    justify-content: space-between;
+    padding: 11px;
+    border-radius: 7px;
+
+}
+
+#travle-container-contetnt p {
+    margin: 11px 0;
+}
+
+#sign-btn {
+    background-color: #003b95;
+    color: white;
+
+}
+
+#reg-btn {
+    color: #0263f6;
+    background-color: transparent;
+}
+
+#travle-container-contetnt button {
+    border: none;
+    padding: 11px;
+    border-radius: 7px;
+    cursor: pointer;
+
+}
+
+#reg-btn:hover {
+    background-color: #106df939;
+
+}

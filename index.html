@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking.com| Officali| site</title>
+    <link rel="shortcut icon" href="./assets/image.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div id="tob-bar">
+            <div id="tob-left">
+                <img src="./assets/booking.png" alt="booking">
+            </div>
+            <div id="tob-right">
+                <p>INR</p>
+                <img src="./assets/india.png" alt="india">
+                <i class="fa-regular fa-circle-question"></i>
+                <p>List your property</p>
+                <button>Register </button>
+                <button>Sign in</button>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li class="Satays"><i class="fa-solid fa-bed"></i> Stays</li>
+                <li><i class="fa-solid fa-plane"></i>Flights</li>
+                <li>
+                <li><i class="fa-solid fa-earth-asia"></i>Flight + Hotel </li>
+                <li><i class="fa-solid fa-car"></i>Car rental</li>
+                </li>
+                <li><i class="fa-solid fa-magnet"></i> Attractions</i>
+                <li><i class="fa-brands fa-lyft"></i>Apport taxsi</li>
+            </ul>
+        </nav>
+        <div class="hero-content">
+            <h1>Find your next stay</h1>
+            <p>Search deals on hotels, homes, and much more...</p>
+        </div>
+
+        <div id="input-container">
+            <div class="input-fields">
+                <i class="fa-solid fa-bed"></i>
+                <span class="input-label">
+                    <label for="destination">Enter destination</label>
+                    <input type="text" name="destination" id="destination" placeholder="Indore">
+                </span>
+                <i class="fa-solid fa-x"></i>
+            </div>
+            <div class="input-fields">
+                <i class="fa-solid fa-calendar-check"></i>
+                <span class="input-label">
+                    <label for="dates">select dates</label>
+                    <input type="text" name="dates" id="dates" placeholder="Check-in date — Check-out date">
+                </span>
+            </div>
+
+            <div class="input-fields">
+                <i class="fa-regular fa-user"></i>
+                <span class="input-label">
+                    <label for="occupancy">Select occupancy</label>
+                    <input type="text" name="occupancy" id="occupancy" placeholder="2 adults · 0 children · 1 room">
+                </span>
+                <i class="fa-solid fa-chevron-down"></i>
+            </div>
+            <button>Search</button>
+        </div>
+    </header>
+
+    <main>
+        <section id="offers">
+            <div id="chek-container">
+                <label for="">I'm traveling for work</label>
+                <input type="checkbox" name="" id="work">
+                <label for="">Add fligthts to my search</label>
+                <input type="checkbox" name="" id="search">
+            </div>
+            <div id="off-pro">
+                <h1>Offers</h1>
+                <p>Promotions, deals, and special offers for you</p>
+            </div>
+            <div id="gataways">
+                <div id="gataways-contentnt">
+                    <p id="p-1">Escape for less with our Getaway Deals</p>
+                    <h3>No catch. Just getaways.</h3>
+                    <p id="p-2">At least 15% off select stays worldwide-just book and go.</p>
+                    <button type="button">Save with a geta ways.</button>
+                </div>
+                <div id="gataways-img-container">
+                    <img src="./assets/book .png" alt="image">
+                </div>
+            </div>
+        </section>
+
+        <section id="trip">
+            <h1>Get inspired for your next trip</h1>
+            <h3>Heritage cuisine trails</h3>
+
+            <!-- First row -->
+            <div class="trip-contanier">
+                <div class="trip-cars-cont">
+
+                    <div class="trip-row-contanier bg-img" id="trip-row-1">
+                        <p>India</p>
+                        <h3>New dehli</h3>
+                    </div>
+
+                    <div class="trip-row-contanier bg-img" id="trip-row-2">
+                        <p>India</p>
+                        <h3>Chennai</h3>
+                    </div>
+
+                    <div class="trip-row-contanier bg-img" id="trip-row-3">
+                        <p>India</p>
+                        <h3>Hederabad</h3>
+                    </div>
+
+                    <div class="trip-row-contanier bg-img" id="trip-row-4">
+                        <p>India</p>
+                        <h3>Pondicherry</h3>
+                    </div>
+
+                </div>
+            </div>
+
+            <h3>Heritage cuisine trails</h3>
+
+            <!-- Second row -->
+            <div class="trip-contanier">
+                <div class="trip-cars-cont">
+
+                    <div class="trip-row-contanier bg-img" id="trip-row-5">
+                        <p>India</p>
+                        <h3>Ooty</h3>
+                    </div>
+
+                    <div class="trip-row-contanier bg-img" id="trip-row-6">
+                        <p>India</p>
+                        <h3>Lonavala</h3>
+                    </div>
+
+                    <div class="trip-row-contanier bg-img" id="trip-row-7">
+                        <p>India</p>
+                        <h3>Manali</h3>
+                    </div>
+
+                    <div class="trip-row-contanier bg-img" id="trip-row-8">
+                        <p>India</p>
+                        <h3>Mussoorie</h3>
+                    </div>
+
+                </div>
+            </div>
+
+            <h3>Heritage cuisine trails</h3>
+            <!-- Third row -->
+            <div class="trip-contanier">
+
+                <!--  -->
+                <div class="trip-cars-cont">
+
+                    <div class="trip-row-contanier bg-img" id="trip-row-9">
+                        <p>India</p>
+                        <h3>Bangalore</h3>
+                    </div>
+
+                    <div class="trip-row-contanier bg-img" id="trip-row-10">
+                        <p>India</p>
+                        <h3>Gurganon</h3>
+                    </div>
+
+                    <div class="trip-row-contanier bg-img" id="trip-row-11">
+                        <p>India</p>
+                        <h3>Pune</h3>
+                    </div>
+
+                    <div class="trip-row-contanier bg-img" id="trip-row-12">
+                        <p>India</p>
+                        <h3>Guwahati</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <button id="trip-more">See more <i class="fa-solid fa-angle-down"></i></button>
+
+        <section id="browse-property">
+            <h3>Browse by property type</h3>
+            <div id="browse-property-conatiner">
+
+                <div class="browse-property-cards">
+                    <img src="./assets/hotels.png" alt="hotels">
+                    <h3>Hotels</h3>
+                </div>
+                <div class="browse-property-cards">
+                    <img src="./assets/Apartments.png" alt="Apartments">
+                    <h3>Apartments</h3>
+                </div>
+                <div class="browse-property-cards">
+                    <img src="./assets/Restors.png" alt="Restors">
+                    <h3>Resorts</h3>
+                </div>
+                <div class="browse-property-cards">
+                    <img src="./assets/villas.png" alt="villas">
+                    <h3>Villas</h3>
+                </div>
+            </div>
+        </section>
+
+        <section id="unique-properties">
+            <h1>Stay at our top unique properties</h1>
+            <p>From castles and villas to boats and igloos, we have it all</p>
+            <div class="unique-properties-row">
+                <div class="uni-pro-cards">
+                    <div class="uni-props-cards-img" id="prop-bg-one">
+                        <i class="fa-regular fa-heart"></i>
+                    </div>
+                    <div class="uni-props-content">
+                        <div class="cont-top">
+                            Resort
+                            <span>⭐⭐⭐⭐⭐👍</span>
+                            <span class="top-tag">Genius</span>
+                        </div>
+                        <h4>Marari Beach Resort Alleppey - A CGH Earth Experience</h4>
+                        <p class="pro-location">Alleppey, India</p>
+                        <span class="prop-rating">
+                            <p>9.1</p>
+                            <div class="prop-review">
+                                <span>Wonderful</span>
+                                <span>499 reviews</span>
+                            </div>
+                        </span>
+                        <div class="pro-bottom">
+                            <p>Starting from<span>Rs. 11,200</span></p>
+                            <strong>RS.20,380</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="uni-pro-cards">
+                    <div class="uni-props-cards-img" id="prop-bg-one2">
+                        <i class="fa-regular fa-heart"></i>
+                    </div>
+                    <div class="uni-props-content">
+                        <div class="cont-top">
+                            Resort
+                            <span>⭐⭐⭐⭐⭐👍</span>
+                            <span class="top-tag">Genius</span>
+                        </div>
+                        <h4>Marari Beach Resort Alleppey - A CGH Earth Experience</h4>
+                        <p class="pro-location">Alleppey, India</p>
+                        <span class="prop-rating">
+                            <p>9.1</p>
+                            <div class="prop-review">
+                                <span>Wonderful</span>
+                                <span>499 reviews</span>
+                            </div>
+                        </span>
+                        <div class="pro-bottom">
+                            <p>Starting from<span>Rs. 11,200</span></p>
+                            <strong>RS.20,380</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="uni-pro-cards">
+                    <div class="uni-props-cards-img" id="prop-bg-one3">
+                        <i class="fa-regular fa-heart"></i>
+                    </div>
+                    <div class="uni-props-content">
+                        <div class="cont-top">
+                            Resort
+                            <span>⭐⭐⭐⭐⭐👍</span>
+                            <span class="top-tag">Genius</span>
+                        </div>
+                        <h4>Marari Beach Resort Alleppey - A CGH Earth Experience</h4>
+                        <p class="pro-location">Alleppey, India</p>
+                        <span class="prop-rating">
+                            <p>9.1</p>
+                            <div class="prop-review">
+                                <span>Wonderful</span>
+                                <span>499 reviews</span>
+                            </div>
+                        </span>
+                        <div class="pro-bottom">
+                            <p>Starting from<span>Rs. 11,200</span></p>
+                            <strong>RS.20,380</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="uni-pro-cards">
+                    <div class="uni-props-cards-img" id="prop-bg-one4">
+                        <i class="fa-regular fa-heart"></i>
+                    </div>
+                    <div class="uni-props-content">
+                        <div class="cont-top">
+                            Resort
+                            <span>⭐⭐⭐⭐⭐👍</span>
+                            <span class="top-tag">Genius</span>
+                        </div>
+                        <h4>Marari Beach Resort Alleppey - A CGH Earth Experience</h4>
+                        <p class="pro-location">Alleppey, India</p>
+                        <span class="prop-rating">
+                            <p>9.1</p>
+                            <div class="prop-review">
+                                <span>Wonderful</span>
+                                <span>499 reviews</span>
+                            </div>
+                        </span>
+                        <div class="pro-bottom">
+                            <p>Starting from<span>Rs. 11,200</span></p>
+                            <strong>RS.20,380</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <h3>Deals for the weekend</h3>
+            <p>Save on stays for August 21 - August 23</p>
+            <!-- first row -->
+            <div class="unique-properties-row">
+                <div class="uni-pro-cards">
+                    <div class="uni-props-cards-img" id="prop-bg-one5">
+                        <i class="fa-regular fa-heart"></i>
+                    </div>
+                    <div class="uni-props-content">
+                        <div class="cont-top">
+                            Resort
+                            <span>⭐⭐⭐⭐⭐👍</span>
+                            <span class="top-tag">Genius</span>
+                        </div>
+                        <h4>Marari Beach Resort Alleppey - A CGH Earth Experience</h4>
+                        <p class="pro-location">Alleppey, India</p>
+                        <span class="prop-rating">
+                            <p>9.1</p>
+                            <div class="prop-review">
+                                <span>Wonderful</span>
+                                <span>499 reviews</span>
+                            </div>
+                        </span>
+                        <div class="pro-bottom">
+                            <p>Starting from<span>Rs. 11,200</span></p>
+                            <strong>RS.20,380</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="uni-pro-cards">
+                    <div class="uni-props-cards-img" id="prop-bg-one6">
+                        <i class="fa-regular fa-heart"></i>
+                    </div>
+                    <div class="uni-props-content">
+                        <div class="cont-top">
+                            Resort
+                            <span>⭐⭐⭐⭐⭐👍</span>
+                            <span class="top-tag">Genius</span>
+                        </div>
+                        <h4>Marari Beach Resort Alleppey - A CGH Earth Experience</h4>
+                        <p class="pro-location">Alleppey, India</p>
+                        <span class="prop-rating">
+                            <p>9.1</p>
+                            <div class="prop-review">
+                                <span>Wonderful</span>
+                                <span>499 reviews</span>
+                            </div>
+                        </span>
+                        <div class="pro-bottom">
+                            <p>Starting from<span>Rs. 11,200</span></p>
+                            <strong>RS.20,380</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="uni-pro-cards">
+                    <div class="uni-props-cards-img" id="prop-bg-one7">
+                        <i class="fa-regular fa-heart"></i>
+                    </div>
+                    <div class="uni-props-content">
+                        <div class="cont-top">
+                            Resort
+                            <span>⭐⭐⭐⭐⭐👍</span>
+                            <span class="top-tag">Genius</span>
+                        </div>
+                        <h4>Marari Beach Resort Alleppey - A CGH Earth Experience</h4>
+                        <p class="pro-location">Alleppey, India</p>
+                        <span class="prop-rating">
+                            <p>9.1</p>
+                            <div class="prop-review">
+                                <span>Wonderful</span>
+                                <span>499 reviews</span>
+                            </div>
+                        </span>
+                        <div class="pro-bottom">
+                            <p>Starting from<span>Rs. 11,200</span></p>
+                            <strong>RS.20,380</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="uni-pro-cards">
+                    <div class="uni-props-cards-img" id="prop-bg-one8">
+                        <i class="fa-regular fa-heart"></i>
+                    </div>
+                    <div class="uni-props-content">
+                        <div class="cont-top">
+                            Resort
+                            <span>⭐⭐⭐⭐⭐👍</span>
+                            <span class="top-tag">Genius</span>
+                        </div>
+                        <h4>Marari Beach Resort Alleppey - A CGH Earth Experience</h4>
+                        <p class="pro-location">Alleppey, India</p>
+                        <span class="prop-rating">
+                            <p>9.1</p>
+                            <div class="prop-review">
+                                <span>Wonderful</span>
+                                <span>499 reviews</span>
+                            </div>
+                        </span>
+                        <div class="pro-bottom">
+                            <p>Starting from<span>Rs. 11,200</span></p>
+                            <strong>RS.20,380</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h4>Homes guests love</h4>
+
+            <!-- second row -->
+            <div class="unique-properties-row">
+                <div class="uni-pro-cards">
+                    <div class="uni-props-cards-img" id="prop-bg-one9">
+                        <i class="fa-regular fa-heart"></i>
+                    </div>
+                    <div class="uni-props-content">
+                        <div class="cont-top">
+                            Resort
+                            <span>⭐⭐⭐⭐⭐👍</span>
+                            <span class="top-tag">Genius</span>
+                        </div>
+                        <h4>Marari Beach Resort Alleppey - A CGH Earth Experience</h4>
+                        <p class="pro-location">Alleppey, India</p>
+                        <span class="prop-rating">
+                            <p>9.1</p>
+                            <div class="prop-review">
+                                <span>Wonderful</span>
+                                <span>499 reviews</span>
+                            </div>
+                        </span>
+                        <div class="pro-bottom">
+                            <p>Starting from<span>Rs. 11,200</span></p>
+                            <strong>RS.20,380</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="uni-pro-cards">
+                    <div class="uni-props-cards-img" id="prop-bg-one10">
+                        <i class="fa-regular fa-heart"></i>
+                    </div>
+                    <div class="uni-props-content">
+                        <div class="cont-top">
+                            Resort
+                            <span>⭐⭐⭐⭐⭐👍</span>
+                            <span class="top-tag">Genius</span>
+                        </div>
+                        <h4>Marari Beach Resort Alleppey - A CGH Earth Experience</h4>
+                        <p class="pro-location">Alleppey, India</p>
+                        <span class="prop-rating">
+                            <p>9.1</p>
+                            <div class="prop-review">
+                                <span>Wonderful</span>
+                                <span>499 reviews</span>
+                            </div>
+                        </span>
+                        <div class="pro-bottom">
+                            <p>Starting from<span>Rs. 11,200</span></p>
+                            <strong>RS.20,380</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="uni-pro-cards">
+                    <div class="uni-props-cards-img" id="prop-bg-one11">
+                        <i class="fa-regular fa-heart"></i>
+                    </div>
+                    <div class="uni-props-content">
+                        <div class="cont-top">
+                            Resort
+                            <span>⭐⭐⭐⭐⭐👍</span>
+                            <span class="top-tag">Genius</span>
+                        </div>
+                        <h4>Marari Beach Resort Alleppey - A CGH Earth Experience</h4>
+                        <p class="pro-location">Alleppey, India</p>
+                        <span class="prop-rating">
+                            <p>9.1</p>
+                            <div class="prop-review">
+                                <span>Wonderful</span>
+                                <span>499 reviews</span>
+                            </div>
+                        </span>
+                        <div class="pro-bottom">
+                            <p>Starting from<span>Rs. 11,200</span></p>
+                            <strong>RS.20,380</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="uni-pro-cards">
+                    <div class="uni-props-cards-img" id="prop-bg-one12">
+                        <i class="fa-regular fa-heart"></i>
+                    </div>
+                    <div class="uni-props-content">
+                        <div class="cont-top">
+                            Resort
+                            <span>⭐⭐⭐⭐⭐👍</span>
+                            <span class="top-tag">Genius</span>
+                        </div>
+                        <h4>Marari Beach Resort Alleppey - A CGH Earth Experience</h4>
+                        <p class="pro-location">Alleppey, India</p>
+                        <span class="prop-rating">
+                            <p>9.1</p>
+                            <div class="prop-review">
+                                <span>Wonderful</span>
+                                <span>499 reviews</span>
+                            </div>
+                        </span>
+                        <div class="pro-bottom">
+                            <p>Starting from<span>Rs. 11,200</span></p>
+                            <strong>RS.20,380</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h3>Looking for the perfect stay?</h3>
+            <p>Travelers with similar searches booked these properties</p>
+            <!-- third row -->
+            <div class="unique-properties-row">
+                <div class="uni-pro-cards">
+                    <div class="uni-props-cards-img" id="prop-bg-one13">
+                        <i class="fa-regular fa-heart"></i>
+                    </div>
+                    <div class="uni-props-content">
+                        <div class="cont-top">
+                            Resort
+                            <span>⭐⭐⭐⭐⭐👍</span>
+                            <span class="top-tag">Genius</span>
+                        </div>
+                        <h4>Marari Beach Resort Alleppey - A CGH Earth Experience</h4>
+                        <p class="pro-location">Alleppey, India</p>
+                        <span class="prop-rating">
+                            <p>9.1</p>
+                            <div class="prop-review">
+                                <span>Wonderful</span>
+                                <span>499 reviews</span>
+                            </div>
+                        </span>
+                        <div class="pro-bottom">
+                            <p>Starting from<span>Rs. 11,200</span></p>
+                            <strong>RS.20,380</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="uni-pro-cards">
+                    <div class="uni-props-cards-img" id="prop-bg-one14">
+                        <i class="fa-regular fa-heart"></i>
+                    </div>
+                    <div class="uni-props-content">
+                        <div class="cont-top">
+                            Resort
+                            <span>⭐⭐⭐⭐⭐👍</span>
+                            <span class="top-tag">Genius</span>
+                        </div>
+                        <h4>Marari Beach Resort Alleppey - A CGH Earth Experience</h4>
+                        <p class="pro-location">Alleppey, India</p>
+                        <span class="prop-rating">
+                            <p>9.1</p>
+                            <div class="prop-review">
+                                <span>Wonderful</span>
+                                <span>499 reviews</span>
+                            </div>
+                        </span>
+                        <div class="pro-bottom">
+                            <p>Starting from<span>Rs. 11,200</span></p>
+                            <strong>RS.20,380</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="uni-pro-cards">
+                    <div class="uni-props-cards-img" id="prop-bg-one15">
+                        <i class="fa-regular fa-heart"></i>
+                    </div>
+                    <div class="uni-props-content">
+                        <div class="cont-top">
+                            Resort
+                            <span>⭐⭐⭐⭐⭐👍</span>
+                            <span class="top-tag">Genius</span>
+                        </div>
+                        <h4>Marari Beach Resort Alleppey - A CGH Earth Experience</h4>
+                        <p class="pro-location">Alleppey, India</p>
+                        <span class="prop-rating">
+                            <p>9.1</p>
+                            <div class="prop-review">
+                                <span>Wonderful</span>
+                                <span>499 reviews</span>
+                            </div>
+                        </span>
+                        <div class="pro-bottom">
+                            <p>Starting from<span>Rs. 11,200</span></p>
+                            <strong>RS.20,380</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="uni-pro-cards">
+                    <div class="uni-props-cards-img" id="prop-bg-one16">
+                        <i class="fa-regular fa-heart"></i>
+                    </div>
+                    <div class="uni-props-content">
+                        <div class="cont-top">
+                            Resort
+                            <span>⭐⭐⭐⭐⭐👍</span>
+                            <span class="top-tag">Genius</span>
+                        </div>
+                        <h4>Marari Beach Resort Alleppey - A CGH Earth Experience</h4>
+                        <p class="pro-location">Alleppey, India</p>
+                        <span class="prop-rating">
+                            <p>9.1</p>
+                            <div class="prop-review">
+                                <span>Wonderful</span>
+                                <span>499 reviews</span>
+                            </div>
+                        </span>
+                        <div class="pro-bottom">
+                            <p>Starting from<span>Rs. 11,200</span></p>
+                            <strong>RS.20,380</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <section id="travel">
+            <h3>Travel more, spend less</h3>
+            <div id="travel-container">
+                <div id="travle-container-contetnt">
+                    <h3>Sign in, save money</h3>
+                    <p>Save 10% or more at participating properties – just look for the blue Genius label</p>
+                    <button type="button" id="sign-btn">Sign in</button>
+                    <button type="button" id="reg-btn">Register</button>
+                </div>
+
+                <div id="travel-container-img">
+                    <img src="./assets/Genius.png" alt="Genius">
+                </div>
+            </div>
+        </section>
+
+        <section id="travellers">
+            <h3>Popular with travelers from India</h3>
+            <div>
+                <ul></u>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>
